@@ -252,7 +252,7 @@ small {
 
 /* CSS for main elements */
 
-.topic-header {
+.topic-header, topic-header {
 	
 	box-sizing: border-box;
 	margin: 0;
@@ -613,11 +613,15 @@ small {
 	min-height: calc(100vh - 153px)
 }
 
-.docs-blip-warning {
+.docs-blip-warning, blip-warning {
 	border-radius: 8px;
 	border: 1px solid rgb(255, 180, 93);
 	background: linear-gradient(white,rgb(255, 211, 129));
+
+	p {
 	color: rgb(139, 51, 0);
+	};
+
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
 	font-style:italic;
 
@@ -627,11 +631,15 @@ small {
 	padding: 8px;
 	width:calc(100% - 32px);
 }
-.docs-blip-alert {
+.docs-blip-alert, blip-alert {
 	border-radius: 8px;
 	border: 1px solid rgb(255, 68, 68);
-	background: linear-gradient(white,rgb(255, 165, 165));
-	color: rgb(139, 0, 0);
+	background: linear-gradient(white,rgb(255, 199, 199));
+
+	p {
+		color: rgb(139, 0, 0);
+	};
+
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
 	font-style:italic;
 
@@ -641,11 +649,15 @@ small {
 	padding: 8px;
 	width:calc(100% - 32px);
 }
-.docs-blip-disclaimer {
+.docs-blip-disclaimer, blip-disclaimer {
 	border-radius: 8px;
 	border: 1px solid rgb(139, 139, 139);
 	background: linear-gradient(white,rgb(220, 220, 220));
-	color: rgb(64, 64, 64);
+
+	p {
+		color: rgb(64, 64, 64);
+	};
+
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
 	font-style:italic;
 
@@ -655,11 +667,14 @@ small {
 	padding: 8px;
 	width:calc(100% - 32px);
 }
-.docs-blip-info {
+.docs-blip-info, blip-info {
 	border-radius: 8px;
 	border: 1px solid rgb(93, 180, 255);
 	background: linear-gradient(white,rgb(163, 223, 255));
-	color: rgb(0, 51, 139);
+
+	p {
+		color: rgb(0, 51, 139);
+	};
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
 	font-style:italic;
 
@@ -669,11 +684,14 @@ small {
 	padding: 8px;
 	width:calc(100% - 32px);
 }
-.docs-blip-tips {
+.docs-blip-tips, blip-tips {
 	border-radius: 8px;
 	border: 1px solid rgb(145, 206, 46);
 	background: linear-gradient(white,rgb(232, 255, 129));
-	color: rgb(90, 139, 0);
+
+	p {
+		color: rgb(90, 139, 0);
+	}
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
 	font-style:italic;
 	display:flex;
@@ -683,11 +701,14 @@ small {
 	width:calc(100% - 32px);
 }
 
-.docs-blip {
+.docs-blip, blip-generic {
 	border-radius: 8px;
 	border: 1px solid #556879;
 	background: linear-gradient(180deg, #FFFFFF 0%, #E9F5FF 100%);
-	color: #556879;
+
+	p {
+		color: #556879;
+	}
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
 	font-style:italic;
 	display:flex;
@@ -697,7 +718,7 @@ small {
 	width:calc(100% - 32px);
 }
 
-.docs-indent {
+.docs-indent, docs-indent {
 	width:100%;
 	margin:8px 24px 0px;
 	display:flex;

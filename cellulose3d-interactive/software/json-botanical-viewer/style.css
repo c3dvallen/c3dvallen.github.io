@@ -1,0 +1,92 @@
+html {
+    height: 100vh;
+}
+
+body {
+    background: linear-gradient(to bottom, #ACD0EE, #ffffff);
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(56, 92, 158);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 12pt;
+    gap: 8px;
+    height: 100%;
+}
+
+header {
+    margin:auto 8px;
+    padding: 8px;
+    width: calc(100% - 32px);
+    height:fit-content;
+    display:flex;
+    flex-direction:row;
+    gap: 8px;
+    align-items: center;
+    background-image:url('/media/bgtile.svg');
+    border-radius: 8px;
+    border: 1px solid rgb(99, 139, 199);
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.2);
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+
+footer {
+    margin:auto;
+    padding: 8px;
+    display:flex;
+    height:fit-content;
+    flex-direction:row;
+    gap: 8px;
+    align-items: center;
+    background-image:url('/media/bgtile.svg'); 
+    border-radius: 8px;
+    border: 1px solid rgb(99, 139, 199);
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.2);
+    flex-wrap: wrap;
+    flex-grow: 1;
+}
+
+button {
+    background: linear-gradient(to top, #ACD0EE, #e6f1ff);
+    border: 1px solid rgb(83, 134, 168);
+    border-radius: 4px;
+    color: rgb(56, 92, 158);
+    padding: 4px;
+    font-size: 12pt;
+    box-shadow: 0px 2px 2px rgb(0,0,0,0.1);
+}
+
+button:hover {
+    background: linear-gradient(to top, #ACD0EE, #fff);
+    border-color: #747eff;
+}
+
+button:active {
+    background: linear-gradient(to top, #97b7ff, #d1e9ff);
+    border-color: #5660e4;
+}
+
+input {
+    background: linear-gradient(to bottom, #d7edff, white);
+    border: 1px solid rgb(83, 134, 168);
+    border-radius: 4px;
+    color: rgb(56, 92, 158);
+    padding: 4px;
+    font-size: 12pt;
+    box-shadow: 0px 2px 2px rgb(0,0,0,0.1);
+}
+
+input:hover {
+    background: linear-gradient(to bottom, #b2dcff, #fff);
+    border-color: #747eff;
+}
+
+input:active {
+    background: linear-gradient(to top, #97b7ff, #d1e9ff);
+    border-color: #5660e4;
+}
+
+a { cursor: pointer; color: #556879; font-style: italic; transition: color 100ms;}
+a:hover {color: #3F8BD1; transition: color 100ms;}
+a:active {color: #28557F; transition: color 100ms;}
