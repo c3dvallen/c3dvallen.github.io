@@ -6,42 +6,32 @@
 		<title>Cellulose3D Interactive - Wireframe Modelling Tool 2</title>
 		<link rel="icon" type="image/png" href="/media/Paper-GUI-Icon-512x.png">
 		<link rel="stylesheet" href="/styles.css">
+		<style>
+			card-header { color:#28557F; width:100%; margin:0px; };
+			feature-card { flex-grow:1; display:flex; flex-direction:column; gap:8px; };
+		</style>
 	</head>
 	<body>
 		{% include header.html %}
 		<main>
+			<blip-info><img src="/media/docs-info.png"><p>This page is still work-in-progress, a lot might be missing! Anything here is subject to change without notice.</p></blip-info>
+			<blip-info><img src="/media/docs-info.png"><p>Wireframe Modelling Tool 2 is still in public beta! Some features may be broken or missing, and anything inside the project are subject to change without notice. Get updates on Wireframe Modelling Tool 2 from our <a href="/cellulose3d-interactive/docs/blog">Web logs</a>,<a href="/cellulose3d-interactive/docs/">Documentation</a>,or our<a href="/cellulose3d-interactive/docs/blog">Forums</a>.</p></blip-info>
+
 			<div class=header-art style="background-image: url('/media/header-art-c3d.svg');">
 				<img src="/media/c3d-interactive-wordmark.png" style="width: 200px; height: auto; margin:8px;">
 				<div class=header-art-text style="display:flex; align-items:flex-start; justify-content: flex-end; flex-direction:column; gap:8px;">
 					<span style="height:100%"></span>
-					<h1 style="margin:8px 0px; font-family:serif; font-size:36pt;">Let the work speak for itself.</h1>
-					<p style="margin:0px; margin-right: 40%; font-style:italic; font-weight:lighter; color:white;">Cellulose3D Interactive creates games worth playing, and software that makes 3D game development easier in Scratch.</p>
+					<h1 style="margin:8px 0px; font-size:36pt;">The simplest yet advanced 3D modelling tool in Scratch.</h1>
+					<p style="margin:0px; margin-right: 40%; font-style:italic; font-weight:lighter; color:white;">Wireframe Modelling Tool 2 allows you to create simple 3D models in Scratch.</p>
 				</div>
 			</div>
 			
-			<h2 class=topic-header >Featured Software</h2>
 			<div style="margin:8px 32px; display:flex; gap:24px; flex-direction:column">
 				<div style="width:100%; display:flex; flex-direction:row; gap:8px;">
 					<img class=main-imageframe src="https://cdn2.scratch.mit.edu/get_image/project/1321947108_480x360.png" width=360px height=270px>
-					<div style="flex-grow:1; display:flex; flex-direction:column; gap:8px">
-						<h2 style="color:#28557F; width:100%; margin:0px;">Wireframe Modelling Tool</h2>
+					<div class="feature-card">
+						<h2 class="card-header">Temp card</h2>
 						<p style="flex-grow:1; margin:0px 16px;">Wireframe Modelling Tool is a 3D modelling software by Vallen Alexander that allows you to create primitive 3D models with ease. Featuring plugin support, multiple models & objects, and a user interface powered by FlexiGUI 3.0, this software allows you to create the best 3D model you can imagine.</p>
-						<div style="display:flex; gap:8px">
-							<a href="https://scratch.mit.edu/projects/1321947108/" class=input-button style="min-height:32px; padding:8px 16px;">Get Wireframe Modelling Tool in Scratch!</a>
-							<a href="docs/home.html" class=input-button style="min-height:32px; padding:8px 16px;">Read the WMT2 documentation</a>
-						</div>
-					</div>
-				</div>
-				
-				<div style="width:100%; display:flex; flex-direction:row; gap:8px;">
-					<img class=main-imageframe src="https://cdn2.scratch.mit.edu/get_image/project/1273313252_480x360.png" width=360px height=270px>
-					<div style="flex-grow:1; display:flex; flex-direction:column; gap:8px">
-						<h2 style="color:#28557F; width:100%; margin:0px;">FlexiGUI</h2>
-						<p style="flex-grow:1; margin:0px 16px;">FlexiGUI is a user interface engine by Vallen Alexander that lets you build competent, multiple-menu graphical user interfaces easily using code.</p>
-						<div style="display:flex; gap:8px">
-							<a href="https://scratch.mit.edu/studios/51450805/" class=input-button style="min-height:32px; padding:8px 16px;">Get the latest version in Scratch!</a>
-							<a href="docs/home.html" class=input-button style="min-height:32px; padding:8px 16px;">Read FlexiGUI's documentation</a>
-						</div>
 					</div>
 				</div>
 			</div>
@@ -52,10 +42,6 @@
 			<a href="https://scratch.mit.edu/studios/51462572/" style="width:100%; text-decoration:none;"><span class="docs-blip"><img src="/media/cwcanvas-icon.png" style="aspect-ratio:1/1; width:64px;"><p><b>Cellulose3D Scratch Studio</b><br />Visit our Scratch studio to see, or remix our projects.</p></span></a>
 			<a href="https://scratch.mit.edu/projects/1383030601/" style="width:100%; text-decoration:none;"><span class="docs-blip"><img src="/media/jigsaw-piece.png" style="aspect-ratio:1/1; width:64px;"><p><b>Apply as a Studio Member</b><br />Apply as a studio member to contribute to our journey.</p></span></a>
 		</main>
-
-		<script>
-			window.location.replace("/wip.html")
-		</script>
 
 		{% include footer.html %}
 	</body>
