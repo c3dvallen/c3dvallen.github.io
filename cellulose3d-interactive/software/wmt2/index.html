@@ -7,8 +7,9 @@
 		<link rel="icon" type="image/png" href="/media/Paper-GUI-Icon-512x.png">
 		<link rel="stylesheet" href="/styles.css">
 		<style>
-			card-header { color:#28557F; width:100%; margin:0px; };
-			feature-card { flex-grow:1; display:flex; flex-direction:column; gap:8px; };
+			.card-header { color:#28557F; width:100%; margin:0px; };
+			.feature-card { flex-grow:1; display:flex; flex-direction:column; gap:8px; };
+			.card-image-frame {display: flex;padding: 4px;background: linear-gradient(186.08deg, #FFFFFF 4.41%, #DBF0FE 95.59%);border: 1.5px solid rgba(121, 168, 198, 0.75);box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.25);border-radius: 9px;}
 		</style>
 	</head>
 	<body>
@@ -21,23 +22,56 @@
 				<img src="/media/c3d-interactive-wordmark.png" style="width: 200px; height: auto; margin:8px;">
 				<div class=header-art-text style="display:flex; align-items:flex-start; justify-content: flex-end; flex-direction:column; gap:8px;">
 					<span style="height:100%"></span>
-					<h1 style="margin:8px 0px; font-size:36pt;">The simplest yet advanced 3D modelling tool in Scratch.</h1>
-					<p style="margin:0px; margin-right: 40%; font-style:italic; font-weight:lighter; color:white;">Wireframe Modelling Tool 2 allows you to create simple 3D models in Scratch.</p>
+					<h1 style="margin:8px 0px; padding-right: 40%; font-size:36pt;">The simplest yet advanced 3D modelling tool in Scratch.</h1>
+					<p style="margin:0px; margin-right: 40%; font-style:italic; font-weight:lighter; color:white;">Wireframe Modelling Tool 2 allows you to create simple 3D models in Scratch, using an intuitive user-interface.</p>
+					<a class="input-button" href="https://turbowarp.org/1321947108" target="_blank" style="padding: 16px; text-decoration: none; margin-top:8px;">↪ Open in TurboWarp</a>
 				</div>
 			</div>
-			
+			<span style="width:100%; height: 3em;"></span>
 			<div style="margin:8px 32px; display:flex; gap:24px; flex-direction:column">
+				<div style="width:100%; display:flex; flex-direction:row; gap:8px;">
+					<div class="card-image-frame">
+						<img class="main-imageframe" src="https://cdn2.scratch.mit.edu/get_image/project/1321947108_480x360.png" width="360px" height="270px">
+					</div>
+					<div class="feature-card">
+						<h2 class="card-header">Simple to use, yet advanced interface</h2>
+						<p style="flex-grow:1; margin:0px 16px;">Wireframe Modelling Tool 2 uses a modern, intuitive user interface, but powerful enough for advanced users using a professional CAD-style user interface.</p>
+					</div>
+				</div>
+
 				<div style="width:100%; display:flex; flex-direction:row; gap:8px;">
 					<img class=main-imageframe src="https://cdn2.scratch.mit.edu/get_image/project/1321947108_480x360.png" width=360px height=270px>
 					<div class="feature-card">
-						<h2 class="card-header">Temp card</h2>
-						<p style="flex-grow:1; margin:0px 16px;">Wireframe Modelling Tool is a 3D modelling software by Vallen Alexander that allows you to create primitive 3D models with ease. Featuring plugin support, multiple models & objects, and a user interface powered by FlexiGUI 3.0, this software allows you to create the best 3D model you can imagine.</p>
+						<h2 class="card-header">Advanced rendering</h2>
+						<p style="flex-grow:1; margin:0px 16px;">Wireframe Modelling Tool 2 uses FlexiGUI 3.0 and rendering tricks to deliver a complex front-end with little performance cost.</p>
+					</div>
+				</div>
+
+				<div style="width:100%; display:flex; flex-direction:row; gap:8px;">
+					<img class=main-imageframe src="https://cdn2.scratch.mit.edu/get_image/project/1321947108_480x360.png" width=360px height=270px>
+					<div class="feature-card">
+						<h2 class="card-header">Command Line and Plugin Support</h2>
+						<p style="flex-grow:1; margin:0px 16px;">Wireframe Modelling Tool 2 offers extensive command-line functionality and plugin support, allowing users to extend its capabilities and automate workflows.</p>
 					</div>
 				</div>
 			</div>
-
+			<span style="width:100%; height: 3em;"></span>
+			<h2 style="width:100%; text-align: center;">Try Wireframe Modelling Tool 2, free of charge. No strings attached</h2>
+			<div style="margin: 0px auto; display: flex; flex-direction:column; gap: 24px; align-items: center">
+				<iframe
+    				src="https://turbowarp.org/1321947108/embed"
+		    		width="482"
+    				height="412"
+    				allowtransparency="true"
+    				frameborder="0"
+    				scrolling="no"
+    				allowfullscreen
+    				style="color-scheme: auto; border:1px solid #ccc; border-radius: 8px; box-shadow: 0px 0px 8px rgba(0,0,0,0.2);">
+				</iframe>
+				<a href="https://turbowarp.org/1321947108" target="_blank" class="input-button" style="min-height: 48px; font-weight:bold; font-size: 14pt; padding: 16px; text-decoration: none;">↪ Open Wireframe Modelling Tool 2 in TurboWarp</a>
+			</div>
+			<span style="width:100%; height: 3em;"></span>
 			<h2 class=topic-header >Get Involved</h2>
-			<p class=main-text>You can get involved in our community with multiple ways.</p>
 			<a href="https://discord.com/invite/H43WyFTkvt" style="width:100%; text-decoration:none;"><span class="docs-blip"><img src="https://cdn.discordapp.com/icons/1207990186743570442/f34fa424e61970bf54b57e5618a88b91.webp?size=1024" class=main-imageframe style="aspect-ratio:1/1; width:64px;"><p><b>Discord Server</b><br />Join our Discord server to see closed-beta progress, get involved with our endeavors, and talk with like-minded people.</p></span></a>
 			<a href="https://scratch.mit.edu/studios/51462572/" style="width:100%; text-decoration:none;"><span class="docs-blip"><img src="/media/cwcanvas-icon.png" style="aspect-ratio:1/1; width:64px;"><p><b>Cellulose3D Scratch Studio</b><br />Visit our Scratch studio to see, or remix our projects.</p></span></a>
 			<a href="https://scratch.mit.edu/projects/1383030601/" style="width:100%; text-decoration:none;"><span class="docs-blip"><img src="/media/jigsaw-piece.png" style="aspect-ratio:1/1; width:64px;"><p><b>Apply as a Studio Member</b><br />Apply as a studio member to contribute to our journey.</p></span></a>
