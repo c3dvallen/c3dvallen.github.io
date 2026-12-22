@@ -689,7 +689,7 @@ small {
 	border: 1px solid rgb(145, 206, 46);
 	background: linear-gradient(white,rgb(232, 255, 129));
 
-	p, a, p a {
+	p {
 		color: rgb(90, 139, 0);
 	}
 	box-shadow: 0px 0px 2px 1px rgba(0,0,0,0.1);
