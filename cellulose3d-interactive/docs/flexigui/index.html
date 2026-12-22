@@ -86,6 +86,8 @@
 
 				<blip-info><img src="/media/docs-info.png"><p><b>FlexiGUI is now deprecated.</b> This page now serves as a historical documentation for debugging or modifying older projects that still use FlexiGUI. Please read <a href="#deprecation">this section</a>  for details.</p></blip-info>
 
+				<blip-disclaimer><img src="/media/docs-disclaimer.png"><p><b>This webpage is still in development</b>. You may see missing information, placeholders, and other issues. Everything listed here are subject to change without notice.</p></blip-disclaimer>
+
 				<h1 id=about class=topic-header>About FlexiGUI</h1>
 				
 				<p>FlexiGUI is a graphical user interface framework developed by Vallen Alexander to make adaptive graphical user interfaces in Scratch easier to make. The need to make such user interface framework stems from the tedious-ness of manually building a GUI in Scratch using sprites and costumes, and having code separated across multiple sprites.</p>
@@ -292,14 +294,22 @@
 
 				<img src="flexigui-2-button.png" class=main-imageframe style="height:200px" title="FlexiGUI 2.0 button element">
 
-				<p>To be filled.</p>
+				<p>Draws an interactive button that sends broadcast messages when clicked, for the entire duration where the left mouse button is pressed and the button is active.</p>
 				
 				<h3 class="topic-header">Parameters</h3>
 
 				<img src="flexigui-2-button-params.png" class=main-imageframe style="height:100px" title="FlexiGUI 2.0 button parameters">
 
 				<ul>
-					<li>To be filled</li>
+					<li><b>x and y</b> define the top-left corner position of the button, relative to the screen's center.</li>
+					<li><b>w and h</b> define the width and height of the button.</li>
+					<li><b>color</b> defines the base color of the button, written in hexadecimal format: "RRGGBB".</li>
+					<li><b>txt</b> defines the text inside the button</li>
+					<li><b>centre?</b> defines if the text should be centered on the center of the button (if true).</li>
+					<li><b>layer</b> defines what layer the button will be active.</li>
+					<li><b>broadcast</b> defines the broadcast message the button should send during the time when the left mouse button is pressed, and the button is active.</li>
+					<li><b>style?</b> defines if styling should be applied to the text.</li>
+					<li><b>style?</b> defines if styling should be applied to the text.</li>
 				</ul>
 
 				<!-- FlexiGUI 2 Element - Filled box -->
