@@ -66,15 +66,12 @@
 	<body>
 		{% include header.html %}
 		<main style="flex-grow:0; min-height:100vh">
-			<div class=header-art style="background-image: url('/media/header-art.svg');">
-				<div class=header-art-text>
-					<h1 style="margin:8px 0px;">This is not the page you're looking for!</h1>
-					It might have been renamed, moved elsewhere, or deleted entirely.
-					<a class=subtle-links style="font-weight:normal; font-size:12pt;" href="https://c3dvallen.github.io/cellulose3d-interactive/">↩ Go back to homepage</a>
-				</div>
+			<div style="display:flex; gap: 8px; flex-direction:column; margin:auto; align-items:center;">
+				<img src="/media/unknown-symbol-transparent.png" style="width:128px; height:128px; margin:8px 0px; filter:drop-shadow(0px 2px 4px rgba(0,0,0,0.25))" title="404 - Page Not Found">
+				<h1 style="margin:8px 0px;">This is not the page you're looking for!</h1>
+				<p>It might have been renamed, moved elsewhere, or deleted entirely.</p>
+				<p>You can <a href="#" id="call-popup-dialog">send an email report</a> if a broken link in my website leads you to this page.</p>
 			</div>
-			<h2 class=topic-header>Send Feedback</h2>
-			<p>You can send an email if a broken link in my website leads you to this page. <a id="call-popup-dialog">↪Report broken pages</a></p>
 		</main>
 		
 		<div id=dialog-backdrop class=pop-up-dialog-backdrop>
